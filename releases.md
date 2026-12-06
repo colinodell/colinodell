@@ -3,10 +3,10 @@
 All <!-- release_count starts -->54<!-- release_count ends --> of my released projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.4](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.4), today)<br>Convert HTML to Markdown with PHP
-* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.11](https://github.com/thephpleague/commonmark/releases/tag/2.10.11), 4 days ago)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
+* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.4](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.4), yesterday)<br>Convert HTML to Markdown with PHP
+* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.11](https://github.com/thephpleague/commonmark/releases/tag/2.10.11), 5 days ago)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.10](https://github.com/thephpleague/commonmark/releases/tag/2.10.10), 1 weeks ago)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
-* **[seatgeek/buildkit-operator](https://github.com/seatgeek/buildkit-operator)** ([v0.8.3](https://github.com/seatgeek/buildkit-operator/releases/tag/v0.8.3), 4 weeks ago)<br>An operator for managing BuildKit instances on Kubernetes
+* **[seatgeek/buildkit-operator](https://github.com/seatgeek/buildkit-operator)** ([v0.8.3](https://github.com/seatgeek/buildkit-operator/releases/tag/v0.8.3), 1 months ago)<br>An operator for managing BuildKit instances on Kubernetes
 * **[seatgeek/k8s-reconciler-generic](https://github.com/seatgeek/k8s-reconciler-generic)** ([v1.15.1](https://github.com/seatgeek/k8s-reconciler-generic/releases/tag/v1.15.1), 1 months ago)<br>A generic Kubernetes reconciler abstraction based on kubebuilder
 * **[seatgeek/k8s-reconciler-generic](https://github.com/seatgeek/k8s-reconciler-generic)** ([apiobjects/v1.15.1](https://github.com/seatgeek/k8s-reconciler-generic/releases/tag/apiobjects/v1.15.1), 1 months ago)<br>A generic Kubernetes reconciler abstraction based on kubebuilder
 * **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.3](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.3), 2 months ago)<br>Convert HTML to Markdown with PHP
