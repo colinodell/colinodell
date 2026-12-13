@@ -3,9 +3,11 @@
 All <!-- release_count starts -->54<!-- release_count ends --> of my released projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.12](https://github.com/thephpleague/commonmark/releases/tag/2.10.12), yesterday)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
-* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.4](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.4), 6 days ago)<br>Convert HTML to Markdown with PHP
-* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.11](https://github.com/thephpleague/commonmark/releases/tag/2.10.11), 1 weeks ago)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
+* **[colinodell/json5](https://github.com/colinodell/json5)** ([v3.1.1](https://github.com/colinodell/json5/releases/tag/v3.1.1), today)<br>UTF-8 compatible JSON5 parser for PHP
+* **[colinodell/json5](https://github.com/colinodell/json5)** ([v3.1.0](https://github.com/colinodell/json5/releases/tag/v3.1.0), today)<br>UTF-8 compatible JSON5 parser for PHP
+* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.12](https://github.com/thephpleague/commonmark/releases/tag/2.10.12), 2 days ago)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
+* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.4](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.4), 1 weeks ago)<br>Convert HTML to Markdown with PHP
+* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.11](https://github.com/thephpleague/commonmark/releases/tag/2.10.11), 2 weeks ago)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[seatgeek/buildkit-operator](https://github.com/seatgeek/buildkit-operator)** ([v0.8.3](https://github.com/seatgeek/buildkit-operator/releases/tag/v0.8.3), 1 months ago)<br>An operator for managing BuildKit instances on Kubernetes
 * **[seatgeek/k8s-reconciler-generic](https://github.com/seatgeek/k8s-reconciler-generic)** ([v1.15.1](https://github.com/seatgeek/k8s-reconciler-generic/releases/tag/v1.15.1), 2 months ago)<br>A generic Kubernetes reconciler abstraction based on kubebuilder
 * **[seatgeek/k8s-reconciler-generic](https://github.com/seatgeek/k8s-reconciler-generic)** ([apiobjects/v1.15.1](https://github.com/seatgeek/k8s-reconciler-generic/releases/tag/apiobjects/v1.15.1), 2 months ago)<br>A generic Kubernetes reconciler abstraction based on kubebuilder
@@ -18,10 +20,8 @@ All <!-- release_count starts -->54<!-- release_count ends --> of my released pr
 * **[seatgeek/mailroom](https://github.com/seatgeek/mailroom)** ([v0.6.1](https://github.com/seatgeek/mailroom/releases/tag/v0.6.1), 10 months ago)<br>Framework for creating, routing, and delivering user notifications based on events from external systems
 * **[colinodell/psr-testlogger](https://github.com/colinodell/psr-testlogger)** ([v1.3.1](https://github.com/colinodell/psr-testlogger/releases/tag/v1.3.1), 1 years ago)<br>PSR-3 compliant test logger based on psr/log v1's
 * **[seatgeek/mailroom](https://github.com/seatgeek/mailroom)** ([v0.6.0](https://github.com/seatgeek/mailroom/releases/tag/v0.6.0), 1 years ago)<br>Framework for creating, routing, and delivering user notifications based on events from external systems
-* **[colinodell/json5](https://github.com/colinodell/json5)** ([v3.0.0](https://github.com/colinodell/json5/releases/tag/v3.0.0), 3 years ago)<br>UTF-8 compatible JSON5 parser for PHP
 * **[colinodell/aoc-downloader](https://github.com/colinodell/aoc-downloader)** ([v0.1.3](https://github.com/colinodell/aoc-downloader/releases/tag/v0.1.3), 3 years ago)<br>PHP-based utility to download all Advent of Code puzzles and inputs
 * **[colinodell/psr-testlogger](https://github.com/colinodell/psr-testlogger)** ([v1.3.0](https://github.com/colinodell/psr-testlogger/releases/tag/v1.3.0), 3 years ago)<br>PSR-3 compliant test logger based on psr/log v1's
-* **[colinodell/json5](https://github.com/colinodell/json5)** ([v2.3.0](https://github.com/colinodell/json5/releases/tag/v2.3.0), 4 years ago)<br>UTF-8 compatible JSON5 parser for PHP
 * **[thephpleague/config](https://github.com/thephpleague/config)** ([v1.2.0](https://github.com/thephpleague/config/releases/tag/v1.2.0), 4 years ago)<br>Simple yet expressive schema-based configuration library for PHP apps
 * **[colinodell/indentation](https://github.com/colinodell/indentation)** ([v1.0.0](https://github.com/colinodell/indentation/releases/tag/v1.0.0), 5 years ago)<br>PHP library to detect and manipulate indentation of strings and files
 * **[colinodell/indentation](https://github.com/colinodell/indentation)** ([v0.1.0](https://github.com/colinodell/indentation/releases/tag/v0.1.0), 5 years ago)<br>PHP library to detect and manipulate indentation of strings and files
