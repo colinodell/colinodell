@@ -25,8 +25,8 @@ More [projects](https://www.colinodell.com/projects)
 ### Releases of projects I maintain
 
 <!-- recent_releases starts -->
-* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.6](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.6), today)<br>Convert HTML to Markdown with PHP
-* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.15](https://github.com/thephpleague/commonmark/releases/tag/2.10.15), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
+* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.6](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.6), yesterday)<br>Convert HTML to Markdown with PHP
+* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.15](https://github.com/thephpleague/commonmark/releases/tag/2.10.15), yesterday)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.14](https://github.com/thephpleague/commonmark/releases/tag/2.10.14), yesterday)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.5](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.5), 2 days ago)<br>Convert HTML to Markdown with PHP
 * **[seatgeek/buildkit-operator](https://github.com/seatgeek/buildkit-operator)** ([v0.8.4](https://github.com/seatgeek/buildkit-operator/releases/tag/v0.8.4), 2 days ago)<br>An operator for managing BuildKit instances on Kubernetes
