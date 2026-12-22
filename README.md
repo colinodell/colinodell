@@ -25,10 +25,10 @@ More [projects](https://www.colinodell.com/projects)
 ### Releases of projects I maintain
 
 <!-- recent_releases starts -->
+* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.7](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.7), today)<br>Convert HTML to Markdown with PHP
+* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.1](https://github.com/thephpleague/commonmark/releases/tag/2.11.1), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.0](https://github.com/thephpleague/commonmark/releases/tag/2.11.0), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
-* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.10.16](https://github.com/thephpleague/commonmark/releases/tag/2.10.16), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
-* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.6](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.6), 3 days ago)<br>Convert HTML to Markdown with PHP
-* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.5](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.5), 5 days ago)<br>Convert HTML to Markdown with PHP
+* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.6](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.6), 4 days ago)<br>Convert HTML to Markdown with PHP
 * **[seatgeek/buildkit-operator](https://github.com/seatgeek/buildkit-operator)** ([v0.8.4](https://github.com/seatgeek/buildkit-operator/releases/tag/v0.8.4), 5 days ago)<br>An operator for managing BuildKit instances on Kubernetes
 * **[colinodell/json5](https://github.com/colinodell/json5)** ([v3.1.1](https://github.com/colinodell/json5/releases/tag/v3.1.1), 1 weeks ago)<br>UTF-8 compatible JSON5 parser for PHP
 * **[colinodell/json5](https://github.com/colinodell/json5)** ([v3.1.0](https://github.com/colinodell/json5/releases/tag/v3.1.0), 1 weeks ago)<br>UTF-8 compatible JSON5 parser for PHP
@@ -42,8 +42,8 @@ More [recent releases](https://github.com/colinodell/colinodell/blob/main/releas
 * **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)**
 * **[thephpleague/config](https://github.com/thephpleague/config)**
 * **[colinodell/advent-kotlin](https://github.com/colinodell/advent-kotlin)**
-* **[colinodell/json5](https://github.com/colinodell/json5)**
 * **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)**
+* **[colinodell/json5](https://github.com/colinodell/json5)**
 <!-- recent_contributions ends -->
 
 ### From my blog
