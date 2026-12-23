@@ -3,9 +3,9 @@
 All <!-- release_count starts -->54<!-- release_count ends --> of my released projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.7](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.7), today)<br>Convert HTML to Markdown with PHP
-* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.1](https://github.com/thephpleague/commonmark/releases/tag/2.11.1), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
-* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.0](https://github.com/thephpleague/commonmark/releases/tag/2.11.0), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
+* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.7](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.7), yesterday)<br>Convert HTML to Markdown with PHP
+* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.1](https://github.com/thephpleague/commonmark/releases/tag/2.11.1), yesterday)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
+* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.0](https://github.com/thephpleague/commonmark/releases/tag/2.11.0), yesterday)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.6](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.6), 4 days ago)<br>Convert HTML to Markdown with PHP
 * **[seatgeek/buildkit-operator](https://github.com/seatgeek/buildkit-operator)** ([v0.8.4](https://github.com/seatgeek/buildkit-operator/releases/tag/v0.8.4), 6 days ago)<br>An operator for managing BuildKit instances on Kubernetes
 * **[colinodell/json5](https://github.com/colinodell/json5)** ([v3.1.1](https://github.com/colinodell/json5/releases/tag/v3.1.1), 1 weeks ago)<br>UTF-8 compatible JSON5 parser for PHP
