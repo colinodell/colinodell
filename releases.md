@@ -3,8 +3,8 @@
 All <!-- release_count starts -->54<!-- release_count ends --> of my released projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.5](https://github.com/thephpleague/commonmark/releases/tag/2.11.5), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.4](https://github.com/thephpleague/commonmark/releases/tag/2.11.4), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
-* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.3](https://github.com/thephpleague/commonmark/releases/tag/2.11.3), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.7](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.7), 3 days ago)<br>Convert HTML to Markdown with PHP
 * **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.6](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.6), 1 weeks ago)<br>Convert HTML to Markdown with PHP
 * **[seatgeek/buildkit-operator](https://github.com/seatgeek/buildkit-operator)** ([v0.8.4](https://github.com/seatgeek/buildkit-operator/releases/tag/v0.8.4), 1 weeks ago)<br>An operator for managing BuildKit instances on Kubernetes
