@@ -25,7 +25,7 @@ More [projects](https://www.colinodell.com/projects)
 ### Releases of projects I maintain
 
 <!-- recent_releases starts -->
-* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.5](https://github.com/thephpleague/commonmark/releases/tag/2.11.5), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
+* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.5](https://github.com/thephpleague/commonmark/releases/tag/2.11.5), yesterday)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.11.4](https://github.com/thephpleague/commonmark/releases/tag/2.11.4), yesterday)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.7](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.7), 4 days ago)<br>Convert HTML to Markdown with PHP
 * **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.6](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.6), 1 weeks ago)<br>Convert HTML to Markdown with PHP
