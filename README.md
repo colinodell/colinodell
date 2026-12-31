@@ -26,7 +26,7 @@ More [projects](https://www.colinodell.com/projects)
 
 <!-- recent_releases starts -->
 * **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.3.0](https://github.com/thephpleague/html-to-markdown/releases/tag/5.3.0), today)<br>Convert HTML to Markdown with PHP
-* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.11](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.11), today)<br>Convert HTML to Markdown with PHP
+* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.2.11](https://github.com/thephpleague/html-to-markdown/releases/tag/5.2.11), yesterday)<br>Convert HTML to Markdown with PHP
 * **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.13.1](https://github.com/thephpleague/commonmark/releases/tag/2.13.1), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.13.0](https://github.com/thephpleague/commonmark/releases/tag/2.13.0), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[seatgeek/buildkit-operator](https://github.com/seatgeek/buildkit-operator)** ([v0.8.4](https://github.com/seatgeek/buildkit-operator/releases/tag/v0.8.4), 2 weeks ago)<br>An operator for managing BuildKit instances on Kubernetes
@@ -41,8 +41,8 @@ More [recent releases](https://github.com/colinodell/colinodell/blob/main/releas
 <!-- recent_contributions starts -->
 * **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)**
 * **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)**
-* **[thephpleague/config](https://github.com/thephpleague/config)**
 * **[colinodell/advent-kotlin](https://github.com/colinodell/advent-kotlin)**
+* **[thephpleague/config](https://github.com/thephpleague/config)**
 * **[colinodell/json5](https://github.com/colinodell/json5)**
 <!-- recent_contributions ends -->
 
