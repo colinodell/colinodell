@@ -3,9 +3,9 @@
 All <!-- release_count starts -->54<!-- release_count ends --> of my released projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.3.1](https://github.com/thephpleague/html-to-markdown/releases/tag/5.3.1), today)<br>Convert HTML to Markdown with PHP
-* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.13.2](https://github.com/thephpleague/commonmark/releases/tag/2.13.2), today)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
-* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.3.0](https://github.com/thephpleague/html-to-markdown/releases/tag/5.3.0), yesterday)<br>Convert HTML to Markdown with PHP
+* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.4.0](https://github.com/thephpleague/html-to-markdown/releases/tag/5.4.0), today)<br>Convert HTML to Markdown with PHP
+* **[thephpleague/html-to-markdown](https://github.com/thephpleague/html-to-markdown)** ([5.3.1](https://github.com/thephpleague/html-to-markdown/releases/tag/5.3.1), yesterday)<br>Convert HTML to Markdown with PHP
+* **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.13.2](https://github.com/thephpleague/commonmark/releases/tag/2.13.2), yesterday)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[thephpleague/commonmark](https://github.com/thephpleague/commonmark)** ([2.13.1](https://github.com/thephpleague/commonmark/releases/tag/2.13.1), yesterday)<br>Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
 * **[seatgeek/buildkit-operator](https://github.com/seatgeek/buildkit-operator)** ([v0.8.4](https://github.com/seatgeek/buildkit-operator/releases/tag/v0.8.4), 2 weeks ago)<br>An operator for managing BuildKit instances on Kubernetes
 * **[colinodell/json5](https://github.com/colinodell/json5)** ([v3.1.1](https://github.com/colinodell/json5/releases/tag/v3.1.1), 3 weeks ago)<br>UTF-8 compatible JSON5 parser for PHP
@@ -13,8 +13,8 @@ All <!-- release_count starts -->54<!-- release_count ends --> of my released pr
 * **[seatgeek/buildkit-operator](https://github.com/seatgeek/buildkit-operator)** ([v0.8.3](https://github.com/seatgeek/buildkit-operator/releases/tag/v0.8.3), 2 months ago)<br>An operator for managing BuildKit instances on Kubernetes
 * **[seatgeek/k8s-reconciler-generic](https://github.com/seatgeek/k8s-reconciler-generic)** ([v1.15.1](https://github.com/seatgeek/k8s-reconciler-generic/releases/tag/v1.15.1), 2 months ago)<br>A generic Kubernetes reconciler abstraction based on kubebuilder
 * **[seatgeek/k8s-reconciler-generic](https://github.com/seatgeek/k8s-reconciler-generic)** ([apiobjects/v1.15.1](https://github.com/seatgeek/k8s-reconciler-generic/releases/tag/apiobjects/v1.15.1), 2 months ago)<br>A generic Kubernetes reconciler abstraction based on kubebuilder
-* **[colinodell/python-qnapstats](https://github.com/colinodell/python-qnapstats)** ([0.6.2](https://github.com/colinodell/python-qnapstats/releases/tag/0.6.2), 2 months ago)<br>Python API for obtaining QNAP NAS system stats
-* **[colinodell/python-qnapstats](https://github.com/colinodell/python-qnapstats)** ([0.6.1](https://github.com/colinodell/python-qnapstats/releases/tag/0.6.1), 2 months ago)<br>Python API for obtaining QNAP NAS system stats
+* **[colinodell/python-qnapstats](https://github.com/colinodell/python-qnapstats)** ([0.6.2](https://github.com/colinodell/python-qnapstats/releases/tag/0.6.2), 3 months ago)<br>Python API for obtaining QNAP NAS system stats
+* **[colinodell/python-qnapstats](https://github.com/colinodell/python-qnapstats)** ([0.6.1](https://github.com/colinodell/python-qnapstats/releases/tag/0.6.1), 3 months ago)<br>Python API for obtaining QNAP NAS system stats
 * **[wayfair-incubator/pygitops](https://github.com/wayfair-incubator/pygitops)** ([v0.16.2](https://github.com/wayfair-incubator/pygitops/releases/tag/v0.16.2), 9 months ago)<br>Wrapper for low-level git logic. Useful for systems automating git operations.
 * **[wayfair-incubator/pygitops](https://github.com/wayfair-incubator/pygitops)** ([v0.18.0](https://github.com/wayfair-incubator/pygitops/releases/tag/v0.18.0), 9 months ago)<br>Wrapper for low-level git logic. Useful for systems automating git operations.
 * **[seatgeek/mailroom](https://github.com/seatgeek/mailroom)** ([v0.6.1](https://github.com/seatgeek/mailroom/releases/tag/v0.6.1), 10 months ago)<br>Framework for creating, routing, and delivering user notifications based on events from external systems
